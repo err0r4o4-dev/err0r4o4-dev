@@ -43,32 +43,6 @@ Computer Engineering Student at SWU, Thailand
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode" />
 </p>
 
----
-
-## 🚀 Featured Projects
-
-### 🏨 Hotel Booking Web Application
-
-A full-stack hotel reservation system with authentication, room booking,
-payment management, reviews and booking receipts.
-
-**Tech:** React, Node.js, Express, MariaDB and JWT
-
-### 🩺 UniCare
-
-An AI-powered early warning and student support platform that analyzes
-academic, financial and well-being risks.
-
-**Tech:** React, Go, MongoDB and AI
-
-### 🚗 CarAdvisor
-
-An AI chatbot for searching, identifying and comparing car models.
-
-**Tech:** n8n, AI API and Google Sheets
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
